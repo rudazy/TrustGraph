@@ -1,4 +1,4 @@
-export class IntuitionSDK {
+class IntuitionSDK {
   constructor(config = {}) {
     this.apiKey = config.apiKey;
     this.network = config.network || 'base';
@@ -109,11 +109,9 @@ export class IntuitionSDK {
   }
 }
 
-export const IntuitiionSDK = IntuitionSDK;
+const IntuitiionSDK = IntuitionSDK;
 
-if (typeof module !== 'undefined' && typeof module.exports !== 'undefined') {
-  module.exports = {
-    IntuitionSDK,
-    IntuitiionSDK: IntuitionSDK
-  };
-}
+module.exports = {
+  IntuitionSDK,
+  IntuitiionSDK: IntuitionSDK
+};
